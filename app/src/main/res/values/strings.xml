@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">أذان العراق</string>
+    <string name="app_subtitle">الصلاة حياة .. فاحرص عليها</string>
+    <string name="iraq_local_time">التوقيت المحلي للعراق</string>
+    <string name="nav_home">الصفحة الرئيسية</string>
+    <string name="nav_quran">القرآن الكريم</string>
+    <string name="nav_calendar">التقويم الهجري</string>
+    <string name="nav_qibla">القبلة</string>
+    <string name="nav_more">المزيد</string>
+    <string name="alarm_channel_name">تنبيهات الأذان ومواقيت الصلاة</string>
+    <string name="alarm_channel_desc">إشعارات دخول وقت الصلاة والتنبيه قبل الأذان</string>
+    <string name="playback_channel_name">تشغيل الأذان والقرآن الكريم</string>
+    <string name="playback_channel_desc">التحكم بتشغيل صوت الأذان وتلاوة القرآن في الخلفية</string>
+    <string name="stop_athan">إيقاف الأذان</string>
+</resources>

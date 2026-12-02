@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle golden Islamic octagonal ring inside safe zone -->
+    <path
+        android:pathData="M54,22 L76.6,31.4 L86,54 L76.6,76.6 L54,86 L31.4,76.6 L22,54 L31.4,31.4 Z"
+        android:strokeWidth="1.8"
+        android:strokeColor="#66E6C15A" />
+
+    <!-- Crescent moon at top right -->
+    <path
+        android:fillColor="#FFF2C94C"
+        android:pathData="M67,29 A7,7 0 1,0 74,39 A5.5,5.5 0 1,1 67,29 Z" />
+
+    <!-- Minaret left -->
+    <path
+        android:fillColor="#FFE6C15A"
+        android:pathData="M34,42 L36,34 L38,42 L38,73 L34,73 Z" />
+    <path
+        android:fillColor="#FF1FA3B8"
+        android:pathData="M33.2,48 L38.8,48 L38.8,50.5 L33.2,50.5 Z" />
+
+    <!-- Main Mosque Turquoise Dome -->
+    <path
+        android:fillColor="#FF1CA3B8"
+        android:pathData="M42,56 C42,42 54,36 54,36 C54,36 66,42 66,56 Z" />
+    <!-- Golden Dome Finial -->
+    <path
+        android:fillColor="#FFF2C94C"
+        android:pathData="M53.2,31 L54.8,31 L54.8,36.5 L53.2,36.5 Z" />
+
+    <!-- Mosque Base Body -->
+    <path
+        android:fillColor="#FFE6C15A"
+        android:pathData="M38,56 L70,56 L70,73 L38,73 Z" />
+
+    <!-- Central Islamic Arch Door -->
+    <path
+        android:fillColor="#FF092A21"
+        android:pathData="M49,73 L49,63 C49,59.5 54,57.5 54,57.5 C54,57.5 59,59.5 59,63 L59,73 Z" />
+
+    <!-- Side Arched Windows -->
+    <path
+        android:fillColor="#FF092A21"
+        android:pathData="M42,68 L42,63 C42,61.5 44,60.5 44,60.5 C44,60.5 46,61.5 46,63 L46,68 Z" />
+    <path
+        android:fillColor="#FF092A21"
+        android:pathData="M62,68 L62,63 C62,61.5 64,60.5 64,60.5 C64,60.5 66,61.5 66,63 L66,68 Z" />
+
+    <!-- Water reflection wave below mosque (Diyala river) -->
+    <path
+        android:fillColor="#FF2FB6CC"
+        android:pathData="M30,76 C38,74.5 46,77.5 54,76 C62,74.5 70,77.5 78,76 L76,78.5 C69,80 61,77.5 54,78.5 C47,80 39,77.5 32,78.5 Z" />
+</vector>
